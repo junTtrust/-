@@ -1,0 +1,20 @@
+{
+  "format": "Filtered native Codex JSONL records; not a reconstructed summary",
+  "exported_at_utc": "2026-12-19T14:59:24.224834+00:00",
+  "source_file": "rollout-2026-12-19T22-05-04-01a28e9e-d911-7b11-89ef-709831903a0e.jsonl",
+  "source_snapshot_bytes": 1213533,
+  "included_records": 146,
+  "excluded_records": {
+    "runtime_event": 271,
+    "internal_record": 22,
+    "internal_message": 5
+  },
+  "incomplete_lines_at_snapshot": 0,
+  "first_record_at": "2026-12-19T14:05:19.324Z",
+  "last_record_at": "2026-12-19T14:59:24.107Z",
+  "privacy_redactions": [
+    "local home paths",
+    "token-like credentials",
+    "configured private names and provider endpoints"
+  ]
+}
